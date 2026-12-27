@@ -1,0 +1,17 @@
+/* Yalnız paketin öz dəyişənləri: rənglər saytın əsas rənginə uyğunlaşdırılır. */
+html:root {
+  --chat--color--primary: var(--esas);
+  --chat--color--primary-shade-50: #095a4e;
+  --chat--color--primary--shade-100: #074a40;
+  --chat--color--secondary: var(--esas);
+  --chat--color-secondary-shade-50: #095a4e;
+  --chat--color-light: var(--fon);
+  --chat--color-dark: var(--metn);
+  --chat--border-radius: 12px;
+  --chat--font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --chat--header--background: var(--esas);
+  --chat--header--color: #fff;
+  --chat--heading--font-size: 1.25rem;
+  --chat--close--button--color-hover: #fff;
+  --chat--input--send--button--background-hover: var(--esas-aciq);
+}

@@ -1,0 +1,92 @@
+:root {
+  --esas: #0b6b5d;
+  --esas-aciq: #e2f0ed;
+  --fon: #f4f7f6;
+  --metn: #17211f;
+  --ikinci: #55635f;
+  --xett: #d9e2df;
+}
+
+body { margin: 0; background: var(--fon); }
+
+/* Ümumi seçici yoxdur: sayt üslubları chat pəncərəsinə keçmir. */
+.sayt {
+  font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  color: var(--metn);
+  line-height: 1.5;
+}
+
+.sayt, .sayt * { box-sizing: border-box; margin: 0; }
+
+.sayt .en {
+  width: min(100% - 2.5rem, 68rem);
+  margin-inline: auto;
+}
+
+.bas {
+  background: var(--esas);
+  color: #fff;
+  padding: clamp(2.5rem, 8vw, 5rem) 0 clamp(2.25rem, 6vw, 4rem);
+}
+
+.sayt .bas-ad {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.sayt .bas-yazan { margin-top: 0.875rem; font-size: 1.125rem; }
+
+.govde {
+  display: grid;
+  gap: 2.75rem;
+  padding: 2.5rem 0 4rem;
+}
+
+.sayt .bolme-ad { font-size: 1.375rem; margin-bottom: 1rem; }
+.kart-ad { font-size: 1rem; font-weight: 500; color: var(--ikinci); }
+
+.kart {
+  background: #fff;
+  border: 1px solid var(--xett);
+  border-radius: 14px;
+  padding: 1.375rem;
+}
+
+.sayt .esas {
+  margin-top: 0.25rem;
+  font-size: 1.375rem;
+  font-weight: 650;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+.esas::first-letter { text-transform: uppercase; }
+
+.merheleler {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.bitib { background: var(--esas-aciq); border-color: var(--esas); }
+.bitib .esas { color: var(--esas); }
+.sayt .mesul { margin-top: 1rem; color: var(--ikinci); }
+.mesul strong { color: var(--metn); font-weight: 600; }
+
+.qayda {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+.veziyyet { padding: 4rem 1.25rem; text-align: center; }
+
+@media (max-width: 60rem) {
+  .merheleler { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 36rem) {
+  .merheleler, .qayda { grid-template-columns: 1fr; }
+}

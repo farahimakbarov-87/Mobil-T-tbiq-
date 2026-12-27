@@ -1,0 +1,16 @@
+{
+  "ad": "Mobil Tətbiq Layihəsi",
+  "yazan": "sifarişçi və komanda",
+  "merheleler": [
+    { "ad": "Dizayn", "bitib": true, "mesul": "Leyla" },
+    { "ad": "Proqramlaşdırma", "tarix": "28 fevrala qədər", "mesul": "Orxan" },
+    { "ad": "Sınaq", "tarix": "15 marta qədər" },
+    { "ad": "Yayımlanma", "tarix": "1 aprel" }
+  ],
+  "yeni_teleb": "layihə rəhbəri təsdiqləyəndən sonra",
+  "heftelik_gorus": { "gun": "çərşənbə", "saat": "11:00" },
+  "daxili": {
+    "cavab_vermesin": ["büdcə", "müqavilə şərtləri"],
+    "cedvele": ["ad", "telefon", "yeni tələb və ya problem"]
+  }
+}
